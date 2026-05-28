@@ -1,0 +1,24 @@
+# 依赖
+node_modules/
+
+# 日志
+*.log
+npm-debug.log*
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 环境变量
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# 打包产物
+*.zip
+
+# 无用文件
+nul
